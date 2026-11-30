@@ -1,6 +1,21 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "entries": [
+    {
+      "id": "43439b73e2bb",
+      "date": "2026-11-30",
+      "source": "Google Cloud Security",
+      "category": "Mercado",
+      "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/",
+      "impact": [
+        "IAM",
+        "Acesso"
+      ],
+      "action": "Referência para controles de autenticação",
+      "status": "novo",
+      "notes": "Via RSS"
+    },
     {
       "id": "eae6088c2aa7",
       "date": "2026-11-25",
