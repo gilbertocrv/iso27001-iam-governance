@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "entries": [
+    {
+      "id": "70c9ed53fe9e",
+      "date": "2026-12-03",
+      "source": "Microsoft Security",
+      "category": "Mercado",
+      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+      "impact": [
+        "IAM",
+        "Acesso"
+      ],
+      "action": "Monitorar impacto em procedimentos de provisionamento",
+      "status": "novo",
+      "notes": "Via RSS"
+    },
     {
       "id": "43439b73e2bb",
       "date": "2026-11-30",
