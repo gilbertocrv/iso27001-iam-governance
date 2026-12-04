@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "entries": [
     {
       "id": "70c9ed53fe9e",
@@ -13,6 +13,36 @@
         "Acesso"
       ],
       "action": "Monitorar impacto em procedimentos de provisionamento",
+      "status": "novo",
+      "notes": "Via RSS"
+    },
+    {
+      "id": "62593f57baeb",
+      "date": "2026-12-03",
+      "source": "Microsoft Security",
+      "category": "Mercado",
+      "title": "What’s new in Microsoft Security: December 2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+      "impact": [
+        "IAM",
+        "Acesso"
+      ],
+      "action": "Monitorar impacto em procedimentos de provisionamento",
+      "status": "novo",
+      "notes": "Via RSS"
+    },
+    {
+      "id": "add6c019fd61",
+      "date": "2026-12-03",
+      "source": "Google Cloud Security",
+      "category": "Mercado",
+      "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+      "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+      "impact": [
+        "IAM",
+        "Acesso"
+      ],
+      "action": "Referência para controles de autenticação",
       "status": "novo",
       "notes": "Via RSS"
     },
