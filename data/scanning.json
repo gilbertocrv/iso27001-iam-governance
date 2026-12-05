@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "entries": [
+    {
+      "id": "22d835a15be4",
+      "date": "2026-12-04",
+      "source": "AWS Security",
+      "category": "Mercado",
+      "title": "Introducing AWS Credential Daemon",
+      "url": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+      "impact": [
+        "IAM",
+        "GRC"
+      ],
+      "action": "Avaliar relevância para controles de acesso",
+      "status": "novo",
+      "notes": "Via RSS"
+    },
+    {
+      "id": "d38d6c35f00a",
+      "date": "2026-12-04",
+      "source": "AWS Security",
+      "category": "Mercado",
+      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "impact": [
+        "IAM",
+        "GRC"
+      ],
+      "action": "Avaliar relevância para controles de acesso",
+      "status": "novo",
+      "notes": "Via RSS"
+    },
     {
       "id": "70c9ed53fe9e",
       "date": "2026-12-03",
