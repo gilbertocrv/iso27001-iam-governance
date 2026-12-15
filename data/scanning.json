@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "entries": [
+    {
+      "id": "81dabead526f",
+      "date": "2026-12-14",
+      "source": "Microsoft Security",
+      "category": "Mercado",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "impact": [
+        "IAM",
+        "Acesso"
+      ],
+      "action": "Monitorar impacto em procedimentos de provisionamento",
+      "status": "novo",
+      "notes": "Via RSS"
+    },
+    {
+      "id": "bf5d97bdb530",
+      "date": "2026-12-14",
+      "source": "AWS Security",
+      "category": "Mercado",
+      "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+      "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+      "impact": [
+        "IAM",
+        "GRC"
+      ],
+      "action": "Avaliar relevância para controles de acesso",
+      "status": "novo",
+      "notes": "Via RSS"
+    },
     {
       "id": "bbd082327a77",
       "date": "2026-12-11",
