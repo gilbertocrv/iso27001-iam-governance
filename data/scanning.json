@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "entries": [
+    {
+      "id": "dae412463874",
+      "date": "2026-12-21",
+      "source": "Google Cloud Security",
+      "category": "Mercado",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "impact": [
+        "IAM",
+        "Acesso"
+      ],
+      "action": "Referência para controles de autenticação",
+      "status": "novo",
+      "notes": "Via RSS"
+    },
     {
       "id": "f4f8c5149a2a",
       "date": "2026-12-18",
